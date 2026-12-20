@@ -1,0 +1,6 @@
+name: Set up Python
+description: Set up Python environment
+runs:
+  using: node20
+  main: 'index.js'
+  post: 'post.js'   
