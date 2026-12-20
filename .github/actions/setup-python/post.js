@@ -1,2 +1,1 @@
-const core = require('@actions/core');
-core.info('Python setup complete');   
+console.log('Python setup complete');   
